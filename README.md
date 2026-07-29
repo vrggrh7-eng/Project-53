@@ -2,6 +2,8 @@
 
 I'd like to disclose that I do not make any profit from this project. This is my first semi-serious game, and I will treat it as so. 
 
+Made in unity Unity 6.5 (6000.5.0f1)
+
 I have only started game development recently so it would be apricated if you point out bugs.  
 
 if you have any suggestions do not put them in the issues tab, please email me at: ilovemy2kittycats@gmail.com 
